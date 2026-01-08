@@ -1,0 +1,243 @@
+@charset "utf-8";
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+@font-face {
+    font-family: pre;
+    src: url(../font/static/Pretendard-Regular.otf);
+}
+
+header {
+    position: absolute;
+    z-index: 100;
+    width: 100%;
+    height: auto;
+}
+
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+ul {
+    list-style: none;
+    font-family: pre;
+}
+
+.topcolor {
+    background-color: #14259B;
+    width: 100%;
+    height: 1.5vw;
+}
+
+.logo {
+    margin-top: 6px;
+}
+
+nav>ul,
+nav {
+    display: flex;
+}
+
+nav {
+    margin: 3.3vw 7.3vw;
+}
+
+.inner {
+    position: absolute;
+    justify-content: space-between;
+    top: 100px;
+    left: 300px;
+    width: 1400px;
+}
+
+.inner .btinner .hamburger:hover span {
+    background-color: #14259B;
+
+}
+
+.inner li ul li:hover {
+    color: #14259B;
+
+}
+
+.btinner {
+    display: flex;
+    margin-left: 4.5vw;
+    font-size: 1.25rem;
+    font-weight: 800;
+}
+
+.btinner li {
+    margin: 7px 20px;
+}
+
+.iconinner {
+    display: flex;
+    gap: 20px;
+    position: relative;
+    padding: 5px;
+}
+
+.iconinner li:nth-child(1) {
+    padding-top: 3px;
+}
+
+.joininner {
+    font-weight: 600;
+    font-size: 18px;
+}
+
+.joininner>* {
+    margin: 0 7px;
+}
+
+.joininner {
+    display: flex;
+    position: absolute;
+    right: 170px;
+    top: 10px;
+}
+
+
+.hamburger span {
+    width: 25px;
+    height: 3px;
+    display: flex;
+    background-color: black;
+    margin: 5px 0;
+}
+
+.hamburger span:nth-child(2) {
+    width: 22px;
+}
+
+
+
+/* -배너부분 */
+
+.yrswiper .swiper-wrapper {
+    position: absolute;
+    top: 100px;
+    left: 0;
+}
+
+.titlewrap {
+    position: absolute;
+    top: 40%;
+    left: 200px;
+}
+
+.title1 {
+    font-size: 40px;
+    font-family: pre;
+}
+
+.title2 {
+    font-size: 50px;
+    font-weight: 600;
+    font-family: pre;
+    margin-top: 8px;
+}
+
+.pcbutton {
+    padding: 40px 0;
+    font-size: 23px;
+    font-family: pre;
+}
+
+.swiper-slide {
+    color: #302222;
+}
+
+/* sec1 */
+
+.sec1 {
+    height: 700px;
+    width: 100%;
+    position: relative;
+}
+
+.addbt {
+    position: absolute;
+    bottom: 30px;
+    left: 50%;
+    transform: translateX(-50%);
+    border: 1px solid #302222;
+    border-radius: 30px;
+    width: 100px;
+    text-align: center;
+    height: 40px;
+    line-height: 35px;
+}
+
+.tapcontentwrap>* {
+    display: flex;
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    gap: 70px;
+}
+
+.tapcontent-cookies,
+.tapcontent-health,
+.tapcontent-heywater,
+.tapcontent-esabi {
+    display: none;
+}
+
+
+.bigtitle {
+    text-align: center;
+    font-size: 22px;
+    font-weight: 800;
+    margin: 70px auto;
+}
+
+.tapbutton1 {
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+    margin: 80px;
+    font-size: 18px;
+    font-family: pre;
+    font-weight: 500;
+}
+
+.tapbutton1>* {
+    width: 150px;
+    height: 54px;
+    white-space: nowrap;
+    border: 1px solid #302222;
+    border-radius: 30px;
+    text-align: center;
+    line-height: 52px;
+    background-color: #f0f0f0;
+}
+
+
+.contentstitle {
+    text-align: center;
+}
+
+.tapconbox:nth-child(1) img {
+    width: 150px;
+
+}
+
+.tapconbox:nth-child(2) img {
+    width: 133px;
+
+}
+
+/* 이미지에 a 넣기 */
+
+.banner1{
+    margin-top: 100px;
+}
+
